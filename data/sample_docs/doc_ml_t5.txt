@@ -1,0 +1,1 @@
+T5 is a text-to-text Transformer model that can be fine-tuned for sequence-to-sequence tasks, including summarization and translation. LoRA reduces fine-tuning cost by injecting low-rank adapters into attention layers.

@@ -1,0 +1,1 @@
+Retrieval-Augmented Generation (RAG) systems combine a retriever and a generator. Effective retrieval depends on query formulation, indexing strategy, and embedding model choice.

@@ -1,0 +1,21 @@
+# Core
+torch>=2.1.0
+transformers>=4.44.0
+datasets>=2.20.0
+accelerate>=0.33.0
+peft>=0.11.1
+
+# Retrieval
+sentence-transformers>=2.7.0
+faiss-cpu>=1.7.4
+
+# Utils
+numpy>=1.26.0
+pandas>=2.2.0
+scikit-learn>=1.4.0
+tqdm>=4.66.0
+pyyaml>=6.0.1
+python-dotenv>=1.0.1
+
+# Optional rewriter
+openai>=1.40.0

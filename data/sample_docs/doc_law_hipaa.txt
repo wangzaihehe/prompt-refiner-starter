@@ -1,0 +1,1 @@
+HIPAA establishes national standards to protect sensitive patient health information. Covered entities must implement safeguards to ensure confidentiality, integrity, and availability of PHI.

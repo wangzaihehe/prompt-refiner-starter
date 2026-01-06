@@ -1,0 +1,3 @@
+embed_model: sentence-transformers/all-MiniLM-L6-v2
+index_path: artifacts/faiss.index
+k: 5

@@ -1,0 +1,1 @@
+FAISS is a library for efficient similarity search and clustering of dense vectors. It supports various index types, including Flat and IVF, and can handle large-scale nearest neighbor search.

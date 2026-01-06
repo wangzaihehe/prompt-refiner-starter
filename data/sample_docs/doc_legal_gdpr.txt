@@ -1,0 +1,1 @@
+The General Data Protection Regulation (GDPR) requires organizations to define lawful bases for processing personal data, such as consent or legitimate interest. Data subjects have rights to access, rectification, erasure, and portability.
